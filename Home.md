@@ -26,7 +26,8 @@ e.	Desbloquear	aparelho	do	filho:	após	o	filho	solicitar desbloqueio o pai desb
  
 4.	Diagrama de caso de uso.
  
-![Imagem3](https://user-images.githubusercontent.com/111023379/224862351-5a33a2f7-eb20-44b9-9d6c-f7f70b864b8f.png)
+![teste](https://user-images.githubusercontent.com/111023379/224879118-aedfc9cd-d2d5-4ce9-b0cb-f01dbca6e34a.png)
+
 
 TG2
 1.
