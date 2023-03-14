@@ -29,8 +29,11 @@ e.	Desbloquear	aparelho	do	filho:	após	o	filho	solicitar desbloqueio o pai desb
 ![Imagem3](https://user-images.githubusercontent.com/111023379/224862351-5a33a2f7-eb20-44b9-9d6c-f7f70b864b8f.png)
 
 TG2
-1
-![Imagem1](https://user-images.githubusercontent.com/111023379/224864823-ea63bef6-2325-4d08-ae55-e39d2ad96a25.png)
+1.
+
+
+![Imagem5](https://user-images.githubusercontent.com/111023379/224864956-9ad447d6-beaa-42c0-83c8-cadf03f624b1.png)
+
 
 3. Usamos o exemplo de padrão de análise do E-commerce, usamos como exemplo a parte do profile, só adicionamos mais um atributo, todas as partes foram descritas com base nos casos de uso com exceção ao profile.
 
