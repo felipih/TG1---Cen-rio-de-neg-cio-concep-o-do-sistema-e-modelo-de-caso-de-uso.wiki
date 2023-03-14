@@ -10,13 +10,13 @@ Modelo de caso de uso
 
 1.	Atores:
 
-Pais/ Responsável: cadastrar, logar, sincronizar o aplicativo com o aparelho do filho, define o tempo limite, aprova o desbloqueio.
+Pais/ Responsável: cadastrar, logar, sincronizar o aplicativo com o aparelho do filho, definir o tempo limite, aprovar o desbloqueio.
 
-Criança : utiliza o dispositivo, solicita desbloqueio.
+Criança : utilizar o dispositivo, solicitar desbloqueio.
 
 2.	Casos De Usos:
 a.	Cadastrar novo usuário: o pai faz seu cadastro e do filho.
-b.	Logar	no	sistema:	faz	o	login	na	conta	previamente cadastrada.
+b.	Logar no sistema: faz o login na conta previamente cadastrada.
 c.	Sincronizar aparelho do filho: sincroniza o ID do pai com o ID do celular do filho.
 d.	Definir	tempo	limite:	define	o	tempo	que	julga	ser necessário.
 e.	Desbloquear	aparelho	do	filho:	após	o	filho	solicitar desbloqueio o pai desbloqueia se quiser.
