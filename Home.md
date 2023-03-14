@@ -15,11 +15,11 @@ Pais/ Responsável: cadastrar, logar, sincronizar o aplicativo com o aparelho do
 Criança : utilizar o dispositivo, solicitar desbloqueio.
 
 2.	Casos De Usos:
-a.	Cadastrar novo usuário: 
-b.	Logar no sistema: faz o login na conta previamente cadastrada.
-c.	Sincronizar aparelho do filho: sincroniza o ID do pai com o ID do celular do filho.
-d.	Definir	tempo	limite:	define	o	tempo	que	julga	ser necessário.
-e.	Desbloquear	aparelho	do	filho:	após	o	filho	solicitar desbloqueio o pai desbloqueia se quiser.
+a.	Cadastrar novo usuário: pai se cadastra por meio de um formulário e após isso cadastra o filho.
+b.	Logar no sistema: entra na conta com o ID fornecido após o cadastramento por meio do formulário.
+c.	Sincronizar aparelho do filho: clica na tela de sincronizar colocando juntamente na tela o ID do filho.
+d.	Definir	tempo limite: irá clicar na tela de definir tempo, após isso o sistema irá pré-setar o tempo. 	
+e.	Desbloquear aparelho do	filho: irá clicar na tela de desbloquear o aparelho do filho, e o sistema automaticamente liberará o aparelho.
 3.	Especificação de casos de usos:
 
 ![Imagem4](https://user-images.githubusercontent.com/111023379/224862590-bd9560fc-1275-4f5a-a61e-b403bc93fdda.png)
@@ -31,7 +31,7 @@ e.	Desbloquear	aparelho	do	filho:	após	o	filho	solicitar desbloqueio o pai desb
 
 TG2
 1.
-                                           Modelo de Dominio
+                                           Modelo de Domínio
 
 ![Imagem5](https://user-images.githubusercontent.com/111023379/224864956-9ad447d6-beaa-42c0-83c8-cadf03f624b1.png)
 
