@@ -35,12 +35,10 @@ TG2
 1.
                                            Modelo de Domínio
 
-![imagem_2023-03-13_132027646](https://user-images.githubusercontent.com/111023379/225066739-c891d489-fb58-4de1-8c52-44210291b54f.png)
 
+![imagem_2023-03-13_132852217](https://user-images.githubusercontent.com/111023379/225069247-2e177fd1-57da-4e6d-9327-d301aa5e2c44.png)
 
-
-3. Usamos o exemplo de padrão de análise do E-commerce, usamos como exemplo a parte do profile, só adicionamos mais um atributo, todas as partes foram descritas com base nos casos de uso com exceção ao profile.
-
+3. Usamos o exemplo de padrão de análise do Concerto Objeto, em nosso caso Era estritamente necessário que em nosso aplicativo fosse utilizado o Log Bloqueador pois com isso seria possível que o pai ou responsável conseguisse ver que horas ele tinha deixado pré-setado o celular da criança e quantas horas ele tinha deixado ela utilizar
 
 Prototipação
 Principais Elementos: ID do responsável, ID da criança, Sincronização de dispositivo, Definição de tempo.
