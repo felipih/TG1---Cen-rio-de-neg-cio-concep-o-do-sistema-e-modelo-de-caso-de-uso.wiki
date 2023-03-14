@@ -35,7 +35,8 @@ TG2
 1.
                                            Modelo de Domínio
 
-![Imagem5](https://user-images.githubusercontent.com/111023379/224864956-9ad447d6-beaa-42c0-83c8-cadf03f624b1.png)
+![imagem_2023-03-13_132027646](https://user-images.githubusercontent.com/111023379/225066739-c891d489-fb58-4de1-8c52-44210291b54f.png)
+
 
 
 3. Usamos o exemplo de padrão de análise do E-commerce, usamos como exemplo a parte do profile, só adicionamos mais um atributo, todas as partes foram descritas com base nos casos de uso com exceção ao profile.
