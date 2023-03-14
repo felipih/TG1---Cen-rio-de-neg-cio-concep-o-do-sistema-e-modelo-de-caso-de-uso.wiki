@@ -15,7 +15,7 @@ Pais/ Responsável: cadastrar, logar, sincronizar o aplicativo com o aparelho do
 Criança : utilizar o dispositivo, solicitar desbloqueio.
 
 2.	Casos De Usos:
-a.	Cadastrar novo usuário: o pai faz seu cadastro e do filho.
+a.	Cadastrar novo usuário: 
 b.	Logar no sistema: faz o login na conta previamente cadastrada.
 c.	Sincronizar aparelho do filho: sincroniza o ID do pai com o ID do celular do filho.
 d.	Definir	tempo	limite:	define	o	tempo	que	julga	ser necessário.
