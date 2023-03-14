@@ -22,7 +22,8 @@ d.	Definir	tempo limite: irá clicar na tela de definir tempo, após isso o sist
 e.	Desbloquear aparelho do	filho: irá clicar na tela de desbloquear o aparelho do filho, e o sistema automaticamente liberará o aparelho.
 3.	Especificação de casos de usos:
 
-![Imagem4](https://user-images.githubusercontent.com/111023379/224862590-bd9560fc-1275-4f5a-a61e-b403bc93fdda.png)
+![imagem_2023-03-14_002207613](https://user-images.githubusercontent.com/111023379/224885028-d2450802-0dab-4d07-bbf7-fa73fd11205b.png)
+
  
 4.	Diagrama de caso de uso.
  
