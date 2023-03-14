@@ -30,7 +30,7 @@ e.	Desbloquear	aparelho	do	filho:	após	o	filho	solicitar desbloqueio o pai desb
 
 TG2
 1.
-
+                                           Modelo de Dominio
 
 ![Imagem5](https://user-images.githubusercontent.com/111023379/224864956-9ad447d6-beaa-42c0-83c8-cadf03f624b1.png)
 
