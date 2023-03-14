@@ -1,8 +1,8 @@
 Cenário de negócio / Concepção
 1.	As crianças estão passando muito tempo utilizando aparelhos eletrônicos.
-2.	As crianças passam muito tempo em aparelhos eletronicos, ao invés de investir esse tempo em algo mais produtivo como por exemplo: ler um livro, estudar, entre outros.
-3.	O nosso aplicativo irá bloquear o aparelho eletrônico das crianças após um tempo presetado pelos pais ou responsáveis, o aparelho se tornará inutilizável com exceção de fazer ligações.
-4.	Nosso cliente e usuário serão os pais que desejam implentar e instalar o aplicativo no celular de seus filhos, e os envolvidos será seus proprios filhos.
+2.	As crianças passam muito tempo em aparelhos eletrônicos, ao invés de investir esse tempo em algo mais produtivo como por exemplo: ler um livro, estudar, entre outros.
+3.	O nosso aplicativo irá bloquear o aparelho eletrônico das crianças após um tempo pré-setado pelos pais ou responsáveis, o aparelho se tornará inutilizável com exceção de fazer ligações.
+4.	Nosso cliente e usuário serão os pais que desejam implementar e instalar o aplicativo no celular de seus filhos, e os envolvidos será seus próprios filhos.
 5.	Os principais critérios que iremos usar serão: facilidade de acesso para os pais, segurança a ser implementada com senha para os responsáveis.
 
 
@@ -21,7 +21,8 @@ c.	Sincronizar aparelho do filho: sincroniza o ID do pai com o ID do celular do 
 d.	Definir	tempo	limite:	define	o	tempo	que	julga	ser necessário.
 e.	Desbloquear	aparelho	do	filho:	após	o	filho	solicitar desbloqueio o pai desbloqueia se quiser.
 3.	Especificação de casos de usos:
- 
+
+![Imagem4](https://user-images.githubusercontent.com/111023379/224862590-bd9560fc-1275-4f5a-a61e-b403bc93fdda.png)
  
 4.	Diagrama de caso de uso.
  
