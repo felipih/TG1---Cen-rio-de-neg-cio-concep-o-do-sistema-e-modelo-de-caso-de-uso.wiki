@@ -28,5 +28,17 @@ e.	Desbloquear	aparelho	do	filho:	após	o	filho	solicitar desbloqueio o pai desb
  
 ![Imagem3](https://user-images.githubusercontent.com/111023379/224862351-5a33a2f7-eb20-44b9-9d6c-f7f70b864b8f.png)
 
+TG2
+1
+![Imagem1](https://user-images.githubusercontent.com/111023379/224864823-ea63bef6-2325-4d08-ae55-e39d2ad96a25.png)
+
+3. Usamos o exemplo de padrão de análise do E-commerce, usamos como exemplo a parte do profile, só adicionamos mais um atributo, todas as partes foram descritas com base nos casos de uso com exceção ao profile.
+
+
+Prototipação
+Principais Elementos: ID do responsável, ID da criança, Sincronização de dispositivo, Definição de tempo.
+Principais Objetivos: Sincronizar o ID do responsável com o ID da criança e definir o tempo que o responsável julgar ser correto a criança permanecer no dispositivo.
+
+
 
 
