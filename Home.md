@@ -44,6 +44,8 @@ Prototipação
 Principais Elementos: ID do responsável, ID da criança, Sincronização de dispositivo, Definição de tempo.
 Principais Objetivos: Sincronizar o ID do responsável com o ID da criança e definir o tempo que o responsável julgar ser correto a criança permanecer no dispositivo.
 
+https://www.figma.com/file/DN5Ds4Dcq7AjnQhrqRCK0P/Untitled?node-id=0%3A1&t=wRTLXrs23RceCGsT-1
+
 
 
 
