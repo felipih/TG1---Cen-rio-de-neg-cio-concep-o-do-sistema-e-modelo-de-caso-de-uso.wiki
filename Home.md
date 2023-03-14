@@ -1,0 +1,31 @@
+Cenário de negócio / Concepção
+1.	As crianças estão passando muito tempo utilizando aparelhos eletrônicos.
+2.	As crianças passam muito tempo em aparelhos eletronicos, ao invés de investir esse tempo em algo mais produtivo como por exemplo: ler um livro, estudar, entre outros.
+3.	O nosso aplicativo irá bloquear o aparelho eletrônico das crianças após um tempo presetado pelos pais ou responsáveis, o aparelho se tornará inutilizável com exceção de fazer ligações.
+4.	Nosso cliente e usuário serão os pais que desejam implentar e instalar o aplicativo no celular de seus filhos, e os envolvidos será seus proprios filhos.
+5.	Os principais critérios que iremos usar serão: facilidade de acesso para os pais, segurança a ser implementada com senha para os responsáveis.
+
+
+Modelo de caso de uso
+
+1.	Atores:
+
+Pais/ Responsável: cadastrar, logar, sincronizar o aplicativo com o aparelho do filho, define o tempo limite, aprova o desbloqueio.
+
+Criança : utiliza o dispositivo, solicita desbloqueio.
+
+2.	Casos De Usos:
+a.	Cadastrar novo usuário: o pai faz seu cadastro e do filho.
+b.	Logar	no	sistema:	faz	o	login	na	conta	previamente cadastrada.
+c.	Sincronizar aparelho do filho: sincroniza o ID do pai com o ID do celular do filho.
+d.	Definir	tempo	limite:	define	o	tempo	que	julga	ser necessário.
+e.	Desbloquear	aparelho	do	filho:	após	o	filho	solicitar desbloqueio o pai desbloqueia se quiser.
+3.	Especificação de casos de usos:
+ 
+ 
+4.	Diagrama de caso de uso.
+ 
+![Imagem3](https://user-images.githubusercontent.com/111023379/224862351-5a33a2f7-eb20-44b9-9d6c-f7f70b864b8f.png)
+
+
+
