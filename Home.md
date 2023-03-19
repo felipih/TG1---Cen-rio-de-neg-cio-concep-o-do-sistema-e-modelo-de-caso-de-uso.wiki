@@ -50,8 +50,11 @@ Prototipação
 2. https://www.figma.com/file/DN5Ds4Dcq7AjnQhrqRCK0P/Untitled?node-id=0%3A1&t=wRTLXrs23RceCGsT-1
 
 TG3 - Levantamento e especificação de requisitos
-1. Os principais requisitos do nosso sistema é: 
+1. 
 ![imagem_2023-03-19_163144899](https://user-images.githubusercontent.com/111023379/226204408-dc91352d-ec4a-424b-aae5-79d33a3c878f.png)
+2.
+![imagem_2023-03-19_163423734](https://user-images.githubusercontent.com/111023379/226204530-643b62ac-5859-4b8c-bb4d-5486eb6987cd.png)
+
 
 
 
