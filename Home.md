@@ -54,7 +54,7 @@ Levantamento de requisitos:
 1. 
 ![imagem_2023-03-19_164309020](https://user-images.githubusercontent.com/111023379/226204944-58f54396-7898-4c57-b024-92ff8eb28a5a.png)
 2.
-![imagem_2023-03-19_163423734](https://user-images.githubusercontent.com/111023379/226204530-643b62ac-5859-4b8c-bb4d-5486eb6987cd.png)
+![image](https://user-images.githubusercontent.com/111023379/226205326-6ce04422-003b-4297-9a2e-133a79736b45.png)
 
 Especificação de requisitos:
 1.
