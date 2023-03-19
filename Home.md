@@ -51,6 +51,8 @@ Prototipação
 
 TG3 - Levantamento e especificação de requisitos
 1. Os principais requisitos do nosso sistema é: 
+![imagem_2023-03-19_161426266](https://user-images.githubusercontent.com/111023379/226203448-5e36609e-1816-4006-b200-c371c557180a.png)
+
 
 
 
