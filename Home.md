@@ -61,7 +61,21 @@ Levantamento de requisitos:
 ![image](https://user-images.githubusercontent.com/111023379/226205326-6ce04422-003b-4297-9a2e-133a79736b45.png)
 
 Especificação de requisitos:
+
 1.
+
+2.
+
+3.
+
+![image](https://user-images.githubusercontent.com/111023379/226205464-cb62235c-8eb1-470a-b92a-a763f222e7c3.png)
+
+4.
+
+![image](https://user-images.githubusercontent.com/111023379/226205501-fa91f148-0168-457e-abdf-512ca4aa6616.png)
+
+5.
+
 
 
 
