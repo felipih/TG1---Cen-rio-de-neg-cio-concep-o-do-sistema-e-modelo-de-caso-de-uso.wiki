@@ -52,7 +52,7 @@ Prototipação
 TG3 - Levantamento e especificação de requisitos
 Levantamento de requisitos:
 1. 
-![imagem_2023-03-19_163144899](https://user-images.githubusercontent.com/111023379/226204408-dc91352d-ec4a-424b-aae5-79d33a3c878f.png)
+![imagem_2023-03-19_164309020](https://user-images.githubusercontent.com/111023379/226204944-58f54396-7898-4c57-b024-92ff8eb28a5a.png)
 2.
 ![imagem_2023-03-19_163423734](https://user-images.githubusercontent.com/111023379/226204530-643b62ac-5859-4b8c-bb4d-5486eb6987cd.png)
 
