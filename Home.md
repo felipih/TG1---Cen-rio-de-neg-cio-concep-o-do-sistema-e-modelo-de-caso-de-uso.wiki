@@ -1,3 +1,5 @@
+
+![imagem_2023-03-19_163454807](https://user-images.githubusercontent.com/111023379/226204557-59405838-4c22-454f-85bf-d85a64648062.png)
 Cenário de negócio / Concepção
 1.	As crianças estão passando muito tempo utilizando aparelhos eletrônicos.
 2.	As crianças passam muito tempo em aparelhos eletrônicos, ao invés de investir esse tempo em algo mais produtivo como por exemplo: ler um livro, estudar, entre outros.
