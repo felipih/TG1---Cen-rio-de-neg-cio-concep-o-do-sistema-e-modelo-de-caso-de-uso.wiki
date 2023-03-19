@@ -64,7 +64,31 @@ Especificação de requisitos:
 
 1.
 
-2.
+Introdução
+Este documento é o repositório de todos os requisitos do bloqueador não documentados nos casos de uso.
+
+
+Segurança
+•	Toda utilização requer autenticação do usuário.
+•	Para pais/responsáveis e filhos, a autenticação deve ser realizada utilizando duplo fator de verificação (pais/responsável lança uma request para o celular do filho para sincronizar e após isso o filho aceita em seu celular).
+•	Facilidade de recuperação de senha
+
+Usabilidade
+Fatores Humanos
+•	Os pais/responsáveis poderão ver os logs do filho no sistema
+•	Os pais/ responsáveis poderão definir tempo no formato(hh:mm:ss)
+Velocidade, facilidade e processamento isento de erros são de importância primordial no nosso sistema de bloquear de telas, pois os pais/responsáveis desejam utilizar o aplicativo rapidamente, senão eles poderão não utilizar nosso aplicativo por consequência da demora da utilização.
+
+Confiabilidade
+•	Facilidade do sistema utilizar os dados
+•	Banco de dados criado de uma forma coesa e de fácil utilização dos sistema 
+•	Bloqueador não irá interferir quando o aparelho estiver desbloqueado
+
+Desempenho
+A sincronização do aparelho do pais/responsáveis com o aparelho do filho deverá ser feita de maneira extremamente rápida (no máximo 1 minuto).
+O login deverá ser autenticado pelo sistema de maneira rápida e expressiva.
+
+2. usamos o template
 
 3.
 
@@ -75,6 +99,8 @@ Especificação de requisitos:
 ![image](https://user-images.githubusercontent.com/111023379/226205501-fa91f148-0168-457e-abdf-512ca4aa6616.png)
 
 5.
+
+
 
 
 
