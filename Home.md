@@ -53,6 +53,11 @@ TG3 - Levantamento e especificação de requisitos
 
 https://docs.google.com/document/d/1TLFYYI2_PuGH74cglJ8tFnqbIrAlQVBCMs31mb70Yes/edit
 
+TG4 - Modelos de interação com aplicação de padrões GRASP
+
+![image](https://user-images.githubusercontent.com/111023379/235371349-f4db25af-4237-4364-b3a0-d3d3c754e541.png)
+
+
 
 
 
