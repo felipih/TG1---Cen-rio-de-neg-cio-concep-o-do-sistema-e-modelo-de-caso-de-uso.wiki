@@ -55,7 +55,8 @@ https://docs.google.com/document/d/1TLFYYI2_PuGH74cglJ8tFnqbIrAlQVBCMs31mb70Yes/
 
 TG4 - Modelos de interação com aplicação de padrões GRASP
 
-![image](https://user-images.githubusercontent.com/111023379/235371349-f4db25af-4237-4364-b3a0-d3d3c754e541.png)
+![image](https://github.com/felipih/TG1---Cen-rio-de-neg-cio-concep-o-do-sistema-e-modelo-de-caso-de-uso/assets/111023379/2ab7f2b3-f25b-4265-ab47-157c9f32c088)
+
 
 
 
