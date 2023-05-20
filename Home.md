@@ -56,7 +56,11 @@ https://docs.google.com/document/d/1TLFYYI2_PuGH74cglJ8tFnqbIrAlQVBCMs31mb70Yes/
 TG4 - Modelos de interação com aplicação de padrões GRASP
 
 ![image](https://github.com/felipih/TG1---Cen-rio-de-neg-cio-concep-o-do-sistema-e-modelo-de-caso-de-uso/assets/111023379/24e61c35-7e8a-443d-aba2-c810d6dfda92)
-O Padrão Grasp utilizado foi o de Coesão alta, pois o sincronizador foi criado somente a partir do autenticador. Sendo assim, foi utilizado somente para sincronizar.
+Utilizamos o padrão de Coesão alta, pois o sincronizador foi criado somente a partir do SincronizarController. Sendo assim, foi utilizado somente para sincronizar.
+Utilizamos o padrão de criador, pois foi necessário que uma classe criasse outra classe.
+Utilizamos o padrão de indireção, pois
+Utilizamos o padrão de Controlador, pois
+Utilizamos o padrão de Acoplamento Baixo, pois
 
 
 
