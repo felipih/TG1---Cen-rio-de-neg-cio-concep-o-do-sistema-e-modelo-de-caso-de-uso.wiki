@@ -57,10 +57,10 @@ TG4 - Modelos de interação com aplicação de padrões GRASP
 
 ![image](https://github.com/felipih/TG1---Cen-rio-de-neg-cio-concep-o-do-sistema-e-modelo-de-caso-de-uso/assets/111023379/24e61c35-7e8a-443d-aba2-c810d6dfda92)
 Utilizamos o padrão de Coesão alta, pois o sincronizador foi criado somente a partir do SincronizarController. Sendo assim, foi utilizado somente para sincronizar.
-Utilizamos o padrão de criador, pois foi necessário que uma classe criasse outra classe.
-Utilizamos o padrão de indireção, pois
-Utilizamos o padrão de Controlador, pois
-Utilizamos o padrão de Acoplamento Baixo, pois
+Utilizamos o padrão de criador, pois foi necessário que uma classe criasse outra classe(Sincronizador).
+Utilizamos o padrão de indireção, pois para o sincronizar depende do Sincronizador Controller para acontecer
+Utilizamos o padrão de Controlador, pois criamos alguns controladores para receber e tratar as mensagens
+Utilizamos o padrão de Acoplamento Baixo de forma indireta, pois a classes que dependem de outras classes para execução 
 
 
 
