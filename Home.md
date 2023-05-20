@@ -60,7 +60,10 @@ Utilizamos o padrão de Coesão alta, pois o sincronizador foi criado somente a 
 Utilizamos o padrão de criador, pois foi necessário que uma classe criasse outra classe(Sincronizador).
 Utilizamos o padrão de indireção, pois para o sincronizar depende do Sincronizador Controller para acontecer
 Utilizamos o padrão de Controlador, pois criamos alguns controladores para receber e tratar as mensagens
-Utilizamos o padrão de Acoplamento Baixo de forma indireta, pois a classes que dependem de outras classes para execução 
+Utilizamos o padrão de Acoplamento Baixo de forma indireta, pois a classes que dependem de outras classes para execução.
+
+TG5 - Modularização - Diagrama de componentes
+
 
 
 
