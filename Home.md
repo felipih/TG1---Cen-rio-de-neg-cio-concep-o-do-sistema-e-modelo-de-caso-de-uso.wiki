@@ -63,6 +63,7 @@ Utilizamos o padrão de Controlador, pois criamos alguns controladores para rece
 Utilizamos o padrão de Acoplamento Baixo de forma indireta, pois a classes que dependem de outras classes para execução.
 
 TG5 - Modularização - Diagrama de componentes
+![image](https://github.com/felipih/TG1---Cen-rio-de-neg-cio-concep-o-do-sistema-e-modelo-de-caso-de-uso/assets/111023379/5a3d3dca-5b56-4487-aef5-c74787f241f9)
 
 
 
