@@ -64,7 +64,7 @@ Utilizamos o padrão de Acoplamento Baixo de forma indireta, pois a classes que 
 
 TG5 - Modularização - Diagrama de componentes
 ![image](https://github.com/felipih/TG1---Cen-rio-de-neg-cio-concep-o-do-sistema-e-modelo-de-caso-de-uso/assets/111023379/9e314c54-072c-4301-8bc3-04cf630037fd)
-O motivo é que o banco de dados prove para o autenticador e o autenticador é requerido para autenticar usando dados do SGBD, depois o autenticador prove para o LoginController(requerido) os dados necessário para logar. o SGBD prove para o Sincronizar Controller(requerido), pois ele é o único que pode criar e prover dados para o sincronizador(requerido do SincronizarController).
+O motivo é que o banco de dados(interface provedora) prove para o autenticador e o autenticador é requerido(interface requerida) para autenticar usando dados do SGBD, depois o autenticador(interface provedora) envia os dados para o LoginController(interface requerida) necessários para logar. o SGBD(interface provedora) prove para o Sincronizar Controller(interface requerida), pois ele é o único que pode criar e prover dados para o sincronizador(interface requerido do SincronizarController).
 
 
 
