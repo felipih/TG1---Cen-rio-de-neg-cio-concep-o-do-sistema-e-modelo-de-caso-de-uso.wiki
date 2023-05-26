@@ -55,12 +55,12 @@ https://docs.google.com/document/d/1TLFYYI2_PuGH74cglJ8tFnqbIrAlQVBCMs31mb70Yes/
 
 TG4 - Modelos de interação com aplicação de padrões GRASP
 
-![image](https://github.com/felipih/TG1---Cen-rio-de-neg-cio-concep-o-do-sistema-e-modelo-de-caso-de-uso/assets/111023379/0199560a-2699-4e6d-93e6-7322c2cb3a2c)
+![image](https://github.com/felipih/TG1---Cen-rio-de-neg-cio-concep-o-do-sistema-e-modelo-de-caso-de-uso/assets/111023379/add58166-8aee-4c87-a6d0-1b9ca061f35e)
 Utilizamos o padrão de Coesão alta, pois o sincronizador foi criado somente a partir do SincronizarController. Sendo assim, foi utilizado somente para sincronizar.
-Utilizamos o padrão de criador, pois foi necessário que uma classe criasse outra classe(Sincronizador).
-Utilizamos o padrão de indireção, pois para o sincronizar depende do Sincronizador Controller para acontecer
-Utilizamos o padrão de Controlador, pois criamos alguns controladores para receber e tratar as mensagens
-Utilizamos o padrão de Acoplamento Baixo de forma indireta, pois a classes que dependem de outras classes para execução.
+Utilizamos também o padrão de criador, pois foi necessário que uma classe criasse outra classe(Sincronizador).
+foi usado o padrão de indireção, pois para o sincronizar depende do Sincronizador Controller para acontecer.
+Utilizamos o padrão de Controlador, pois criamos alguns controladores para receber e tratar as mensagens.
+Utilizamos o padrão de Acoplamento Baixo de forma indireta, pois as classes dependem de outras classes para execução.
 
 TG5 - Modularização - Diagrama de componentes
 ![image](https://github.com/felipih/TG1---Cen-rio-de-neg-cio-concep-o-do-sistema-e-modelo-de-caso-de-uso/assets/111023379/9e314c54-072c-4301-8bc3-04cf630037fd)
